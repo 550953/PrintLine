@@ -1,1 +1,1 @@
-print("This line will be printed.")
+pip install numpy pandas torch tensorflow scikit-learn
