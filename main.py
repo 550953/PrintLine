@@ -1,1 +1,1 @@
-pip install numpy pandas torch tensorflow scikit-learn
+print(1)
